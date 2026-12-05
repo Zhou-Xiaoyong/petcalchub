@@ -17,13 +17,13 @@ import xml.etree.ElementTree as ET
 REPO = r"E:\WorkBuddy\petcalchub"
 SITE = "https://petcalchub.com"
 SITEMAP = os.path.join(REPO, "sitemap.xml")
-TODAY = "2026-12-03"
+TODAY = "2026-12-05"
 
 # Pages explicitly modified today — bumped to today's lastmod
 MODIFIED_TODAY = {
-    "blog/christmas-plants-and-cats.html",
+    "blog/dog-ate-advent-calendar.html",
     "blog/index.html",
-    "calculators/cat-water.html",
+    "calculators/chocolate-toxicity.html",
 }
 
 # Read existing sitemap to inherit lastmod for unchanged pages
