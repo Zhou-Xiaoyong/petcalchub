@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://petcalchub.com/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -117,6 +117,12 @@
   <url>
     <loc>https://petcalchub.com/blog/dog-ate-raw-bread-dough</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://petcalchub.com/blog/dog-ate-wrapping-paper</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -560,7 +566,7 @@
   </url>
   <url>
     <loc>https://petcalchub.com/calculators/pet-insurance</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
