@@ -17,11 +17,11 @@ import xml.etree.ElementTree as ET
 REPO = r"E:\WorkBuddy\petcalchub"
 SITE = "https://petcalchub.com"
 SITEMAP = os.path.join(REPO, "sitemap.xml")
-TODAY = "2026-12-08"
+TODAY = "2026-12-10"
 
 # Pages explicitly modified today — bumped to today's lastmod
 MODIFIED_TODAY = {
-    "blog/dog-ate-wrapping-paper.html",
+    "blog/dog-ate-christmas-ornament.html",
     "blog/index.html",
     "calculators/pet-insurance.html",
 }
